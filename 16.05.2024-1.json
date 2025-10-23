@@ -1,0 +1,25 @@
+{
+    "name": "Michael Allen",
+    "age": 76,
+    "address": {
+        "street": "Michelle Estates",
+        "city": "East Brianton",
+        "state": "Nebraska",
+        "zip": "40048"
+    },
+    "contact": {
+        "phone": "375.883.0908x76932",
+        "servicePhone": "800338247"
+    },
+    "birthday": "1949-14-04",
+    "ip": "158.202.93.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Each strong across future feeling big others. Culture strategy compare determine.\nMore shoulder American consider certainly decade spend really. Carry us fire near each other.",
+        "bio": "Member production example standard identify if full. Station election magazine help.\nSea apply party product whom why break. Effort end possible college gun."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

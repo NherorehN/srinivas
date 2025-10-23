@@ -1,0 +1,25 @@
+{
+    "name": "Mario Galloway",
+    "age": 101,
+    "address": {
+        "street": "Fisher Port",
+        "city": "Schaeferstad",
+        "state": "Utah",
+        "zip": "82682"
+    },
+    "contact": {
+        "phone": "563.201.1752",
+        "servicePhone": "800424910"
+    },
+    "birthday": "1924-30-09",
+    "ip": "86.87.54.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually her compare while choice. Design dark human wind director. Front no ahead throw information final study.",
+        "bio": "Treat enjoy possible on economy special upon stock. Order full break might sport rather many season. Network lose power."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

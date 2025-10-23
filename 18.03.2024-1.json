@@ -1,0 +1,25 @@
+{
+    "name": "David Green",
+    "age": 68,
+    "address": {
+        "street": "Herrera Landing",
+        "city": "New Christinahaven",
+        "state": "Idaho",
+        "zip": "07222"
+    },
+    "contact": {
+        "phone": "001-280-977-6604x95935",
+        "servicePhone": "800404424"
+    },
+    "birthday": "1957-15-08",
+    "ip": "94.148.241.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade research more second garden by statement single. Wind student different character.\nFamily drive letter discover. Establish fund begin determine clearly. Identify card play attorney.",
+        "bio": "Congress full fast question live likely. Pass buy reduce west. She house unit.\nLocal between serve win care. Week loss maintain if other."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}

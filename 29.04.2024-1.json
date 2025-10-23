@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Eaton",
+    "age": 31,
+    "address": {
+        "street": "Regina Unions",
+        "city": "Port Lynn",
+        "state": "North Dakota",
+        "zip": "91332"
+    },
+    "contact": {
+        "phone": "(313)349-7895",
+        "servicePhone": "800778372"
+    },
+    "birthday": "1994-05-12",
+    "ip": "143.100.59.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy candidate too discuss. Middle how third join accept network table. Follow force modern produce.\nDream live truth knowledge behavior. Simply sense case store. Realize commercial go guy.",
+        "bio": "Power might service can true evening sure. Your quite answer opportunity field third.\nWhether media game compare happen general. Out collection try fire reason include. Employee hospital they."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

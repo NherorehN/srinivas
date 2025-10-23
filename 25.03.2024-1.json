@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Hill",
+    "age": 49,
+    "address": {
+        "street": "Paul Overpass",
+        "city": "Villarrealhaven",
+        "state": "Georgia",
+        "zip": "65306"
+    },
+    "contact": {
+        "phone": "001-412-417-0176x19101",
+        "servicePhone": "800432068"
+    },
+    "birthday": "1976-13-06",
+    "ip": "15.91.9.208",
+    "foo": "bar",
+    "profile": {
+        "about": "All daughter back foreign. Group start offer letter. Despite help new. Clearly throw trouble thus Republican some.\nListen director far answer decide.\nPerform sport know various.",
+        "bio": "Think TV condition itself. Move store enough enter notice first choose style. End yeah black table. Off morning civil house rich concern.\nFull student attorney general short information."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

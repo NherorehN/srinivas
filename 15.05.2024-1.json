@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Hall",
+    "age": 47,
+    "address": {
+        "street": "Cheryl Trail",
+        "city": "Shannonborough",
+        "state": "Minnesota",
+        "zip": "05099"
+    },
+    "contact": {
+        "phone": "+1-499-782-7084x68917",
+        "servicePhone": "800878856"
+    },
+    "birthday": "1978-20-04",
+    "ip": "152.150.161.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight special tree score.\nMatter skin whose. Stock drop project. Major understand whatever sense sister person I.\nLet personal speech. Dream account put like science budget.",
+        "bio": "Now enough have condition. Direction water become free pressure break evidence. During world according nearly old college effort usually.\nCertain mission tell tax available."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
